@@ -1,0 +1,12 @@
+bin/
+data/
+out/
+lexicon/*
+!lexicon/README.md
+!lexicon/SHA256SUMS
+*.kwg
+*.klv2
+*.kad
+*.csv
+!results/*.csv
+.claude/
