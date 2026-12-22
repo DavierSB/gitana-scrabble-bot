@@ -35,8 +35,8 @@ Gitana termina con la Q en el atril en el 4,4 % de las partidas; el Máster, en 
 Requiere Go 1.26 o posterior y los dos archivos del léxico, que **no se incluyen** (ver [lexicon/README.md](lexicon/README.md)).
 
 ```sh
-git clone --recurse-submodules https://github.com/DavierSB/polilexico-gitana
-cd polilexico-gitana
+git clone --recurse-submodules https://github.com/DavierSB/gitana-scrabble-bot
+cd gitana-scrabble-bot
 go build -o bin/ ./cmd/...
 go test ./kit ./endgame ./preendgame ./stuckletters
 ```
